@@ -1,0 +1,786 @@
+[
+  {
+    "id": "s99892a3f",
+    "symptom": "Headache",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "db818b188",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sc2f58233",
+    "symptom": "Migraine (mild)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "deae5a14b",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s93aca347",
+    "symptom": "Fever",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d67d85e43",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sfa18afbe",
+    "symptom": "Common cold",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d4654b83d",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s7fd2369d",
+    "symptom": "Nasal congestion",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "df38adac3",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sa9e8ffc4",
+    "symptom": "Allergic rhinitis",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d752b981a",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s4148a666",
+    "symptom": "Sneezing",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d9ed8f65e",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sfb441d9a",
+    "symptom": "Cough (dry)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d64cd69ab",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s2172a1ce",
+    "symptom": "Cough (wet)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d791f5f8b",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s18e1fb06",
+    "symptom": "Sore throat",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "ddaf95a9f",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sb63f69b3",
+    "symptom": "Acid reflux",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d83c21650",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s49a164ae",
+    "symptom": "Heartburn",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d3413de0c",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sd1d18e0e",
+    "symptom": "Indigestion",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d41e2b6d5",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s5d83a493",
+    "symptom": "Gas & bloating",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "dfa868faa",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s4917c15d",
+    "symptom": "Constipation",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "de296b46d",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s6778200b",
+    "symptom": "Diarrhea",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "dcac9fbf0",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s0481dbdc",
+    "symptom": "Motion sickness",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d71c13cb6",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sf20e859b",
+    "symptom": "Nausea",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d8fb369da",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s7e3e8a86",
+    "symptom": "Vomiting (mild)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d7e32622a",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sdc414567",
+    "symptom": "Muscle pain",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d724b066f",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s0fc26e7a",
+    "symptom": "Back pain",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d65e50c65",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s94264dad",
+    "symptom": "Joint pain",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d90273224",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s07f0fbd3",
+    "symptom": "Sprain/strain",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "dd170ce0c",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sd510cecb",
+    "symptom": "Sunburn",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "dcb024df8",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s5e6461ff",
+    "symptom": "Rashes",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d72b054a0",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sd47fdc5b",
+    "symptom": "Itching",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d0eea76ee",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s1613c5b8",
+    "symptom": "Hives",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "da867c09e",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s9303078b",
+    "symptom": "Dandruff",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d212b5a40",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sf859cec6",
+    "symptom": "Acne (mild)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "df39ab14d",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sff007585",
+    "symptom": "Dry eyes",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d684c506d",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s1a9dc002",
+    "symptom": "Red eyes",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "dc234dd16",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s9d6a35d1",
+    "symptom": "Ear pain (mild)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d092c4d35",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sde07fbb7",
+    "symptom": "Toothache (mild)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d2082c73d",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sc50a470a",
+    "symptom": "Bad breath",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "dd828d146",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sc66d0f1f",
+    "symptom": "Mouth ulcer",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d7ad1ba25",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s9c0ed902",
+    "symptom": "Insomnia (mild)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d6722319d",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sa31eb1c9",
+    "symptom": "Stress",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d5bc138b2",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sae85e36e",
+    "symptom": "Fatigue",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d481a582f",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s0b875d31",
+    "symptom": "Low appetite",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d6fc132cd",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sf496edfa",
+    "symptom": "Cold sores",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d97eedc4b",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s77bdaef0",
+    "symptom": "Hemorrhoids",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d6cdf9c3c",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "see8a8626",
+    "symptom": "Cracked heels",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d48a2de06",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s75bd85cb",
+    "symptom": "Dry skin",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d0f4e78b3",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s43188491",
+    "symptom": "Eczema",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "ddbe50d29",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s16c15ae0",
+    "symptom": "Allergic skin reaction",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d7e40cfde",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "sde421390",
+    "symptom": "UTI (mild burning)",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d10ab75a4",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s97ddf090",
+    "symptom": "Menstrual cramps",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "dae351a41",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s8f4954e0",
+    "symptom": "PMS symptoms",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "d032b6220",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  },
+  {
+    "id": "s4d1d98ae",
+    "symptom": "Minor cuts",
+    "severity": "",
+    "frequency": "",
+    "sideEffects": "",
+    "drugs": [
+      {
+        "id": "dd6d132f4",
+        "name": "",
+        "dose": "",
+        "form": "",
+        "remaining": 0
+      }
+    ]
+  }
+]
